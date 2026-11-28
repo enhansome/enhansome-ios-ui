@@ -352,7 +352,7 @@
             "open_issues": 13,
             "owner": "shu223",
             "repo": "PulsingHalo",
-            "stars": 1778,
+            "stars": 1777,
             "topics": []
           },
           "first_seen": "2026-08-29T00:36:12.688Z"
@@ -400,7 +400,7 @@
             "open_issues": 37,
             "owner": "CosmicMind",
             "repo": "Material",
-            "stars": 12024,
+            "stars": 12023,
             "topics": [
               "animation",
               "card",
@@ -441,7 +441,7 @@
             "open_issues": 34,
             "owner": "nghialv",
             "repo": "MaterialKit",
-            "stars": 2486,
+            "stars": 2485,
             "topics": []
           },
           "first_seen": "2026-08-29T00:36:12.688Z"
@@ -559,7 +559,7 @@
             "open_issues": 2,
             "owner": "KyoheiG3",
             "repo": "SimpleAlert",
-            "stars": 391,
+            "stars": 392,
             "topics": [
               "customizable",
               "ios",
@@ -800,7 +800,7 @@
             "open_issues": 334,
             "owner": "mwaterfall",
             "repo": "MWPhotoBrowser",
-            "stars": 8688,
+            "stars": 8687,
             "topics": []
           },
           "first_seen": "2026-08-29T00:36:12.688Z"
@@ -1051,7 +1051,7 @@
             "open_issues": 1,
             "owner": "ninjaprox",
             "repo": "NVActivityIndicatorView",
-            "stars": 10713,
+            "stars": 10712,
             "topics": [
               "animation",
               "carthage",
@@ -1346,7 +1346,7 @@
             "open_issues": 5,
             "owner": "Ramotion",
             "repo": "adaptive-tab-bar",
-            "stars": 1998,
+            "stars": 1997,
             "topics": [
               "ios",
               "library",
@@ -1756,7 +1756,7 @@
             "open_issues": 28,
             "owner": "jverdi",
             "repo": "JVFloatLabeledTextField",
-            "stars": 7128,
+            "stars": 7127,
             "topics": [
               "carthage",
               "floating-labels",
@@ -1824,7 +1824,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T00:07:45.449Z",
+    "last_updated": "2026-11-28T22:31:26.672Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome iOS UI/UX libraries",
