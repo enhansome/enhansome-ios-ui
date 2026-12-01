@@ -352,7 +352,7 @@
             "open_issues": 13,
             "owner": "shu223",
             "repo": "PulsingHalo",
-            "stars": 1777,
+            "stars": 1778,
             "topics": []
           },
           "first_seen": "2026-08-29T00:36:12.688Z"
@@ -400,7 +400,7 @@
             "open_issues": 37,
             "owner": "CosmicMind",
             "repo": "Material",
-            "stars": 12025,
+            "stars": 12027,
             "topics": [
               "animation",
               "card",
@@ -1051,7 +1051,7 @@
             "open_issues": 1,
             "owner": "ninjaprox",
             "repo": "NVActivityIndicatorView",
-            "stars": 10712,
+            "stars": 10714,
             "topics": [
               "animation",
               "carthage",
@@ -1735,7 +1735,7 @@
             "open_issues": 79,
             "owner": "slackhq",
             "repo": "SlackTextViewController",
-            "stars": 8241,
+            "stars": 8240,
             "topics": []
           },
           "first_seen": "2026-08-29T00:36:12.688Z"
@@ -1824,7 +1824,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T22:45:08.785Z",
+    "last_updated": "2026-12-01T07:05:17.658Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome iOS UI/UX libraries",
@@ -1836,7 +1836,7 @@
       "open_issues": 11,
       "owner": "cjwirth",
       "repo": "awesome-ios-ui",
-      "stars": 11232,
+      "stars": 11233,
       "topics": []
     },
     "original_repository_sha": "2bb9ace467fc5048fbdbb52e8fb558cc3973a422",
